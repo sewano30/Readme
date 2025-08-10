@@ -1,0 +1,32 @@
+# 👋 Hi, I'm [Your Name]!
+
+I'm a passionate **Web Developer** skilled in building modern and responsive web applications.
+
+## 🚀 About Me
+
+- 🔭 Currently working on exciting web projects.
+- 🌱 Constantly learning new web technologies.
+- 💡 Love crafting beautiful and functional user interfaces.
+
+## 🛠️ Tech Stack
+
+- **Frontend:**  
+  ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=fff)
+  ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=fff)
+  ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=333)
+  ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat&logo=nextdotjs)
+- **Others:**  
+  JavaScript, TypeScript, Sass, Tailwind CSS, etc.
+
+## 📫 How to reach me
+
+- Email: [your.email@example.com](mailto:your.email@example.com)
+- GitHub: [sewano30](https://github.com/sewano30)
+
+## ⚡ Fun Fact
+
+> I build web apps that are not just functional, but also delightful to use!
+
+---
+
+*Feel free to connect and collaborate!*
